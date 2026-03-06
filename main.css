@@ -1,0 +1,129 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f6f9;
+}
+
+
+/* TOPO */
+
+header{
+background:linear-gradient(90deg,#003b8e,#00a86b);
+color:white;
+text-align:center;
+padding:60px;
+}
+
+header h1{
+margin:0;
+font-size:40px;
+}
+
+header p{
+font-size:18px;
+margin:10px 0 25px 0;
+}
+
+
+/* BOTÃO */
+
+.botao-contato{
+
+background:#00c46b;
+color:white;
+padding:15px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+transition:0.3s;
+
+}
+
+.botao-contato:hover{
+
+background:#00a85c;
+transform:scale(1.05);
+
+}
+
+
+/* PRODUTOS */
+
+.produtos{
+
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+gap:40px;
+padding:60px;
+max-width:1200px;
+margin:auto;
+
+}
+
+
+/* CARD */
+
+.produto{
+
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+
+}
+
+.produto:hover{
+
+transform:translateY(-10px);
+box-shadow:0 20px 35px rgba(0,0,0,0.2);
+
+}
+
+
+/* IMAGEM */
+
+.foto-produto{
+
+width:200px;
+height:auto;
+margin:auto;
+display:block;
+margin-bottom:15px;
+border-radius:10px;
+
+}
+
+
+/* TITULO */
+
+.produto h2{
+
+color:#003b8e;
+
+}
+
+
+/* PREÇO */
+
+.preco{
+
+color:#00a86b;
+font-size:24px;
+font-weight:bold;
+
+}
+
+
+/* RODAPÉ */
+
+footer{
+
+background:#003b8e;
+color:white;
+text-align:center;
+padding:20px;
+
+}
